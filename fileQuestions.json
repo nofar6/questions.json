@@ -1,0 +1,1372 @@
+[
+	{
+		"question": "What is the largest land animal?",
+		"answers": [
+			"Hippopotamus",
+			"African Bush Elephant",
+			"Rhinoceros",
+			"Giraffe"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "How many hearts does an octopus have?",
+		"answers": [
+			"One",
+			"Two",
+			"Three",
+			"Four"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "What is a baby kangaroo called?",
+		"answers": [
+			"Cub",
+			"Kit",
+			"Joey",
+			"Fawn"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "What is the collective noun for a group of crows?",
+		"answers": [
+			"Flock",
+			"Murder",
+			"Clutch",
+			"Gaggle"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "Which animal is the only mammal capable of true sustained flight?",
+		"answers": [
+			"Flying Squirrel",
+			"Ostrich",
+			"Bat",
+			"Sugar Glider"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "What is the fastest land animal?",
+		"answers": [
+			"Lion",
+			"Cheetah",
+			"Gazelle",
+			"Pronghorn"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is the horn of a rhinoceros made of?",
+		"answers": [
+			"Bone",
+			"Keratin",
+			"Ivory",
+			"Cartilage"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What color is a polar bear's skin?",
+		"answers": [
+			"White",
+			"Black",
+			"Transparent",
+			"Gray"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "Which animal has the highest blood pressure?",
+		"answers": [
+			"Blue Whale",
+			"Elephant",
+			"Giraffe",
+			"Crocodile"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "Which two mammals lay eggs instead of giving birth to live young?",
+		"answers": [
+			"Dolphin and Seal",
+			"Platypus and Echidna",
+			"Opossum and Kangaroo",
+			"Sloth and Armadillo"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is the collective noun for a group of rhinoceroses?",
+		"answers": [
+			"Herd",
+			"Crash",
+			"Tower",
+			"Drove"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is the primary food source for a Giant Panda?",
+		"answers": [
+			"Fish",
+			"Bamboo",
+			"Honey",
+			"Small Rodents"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is the only land mammal that cannot jump?",
+		"answers": [
+			"Hippopotamus",
+			"Rhinoceros",
+			"Elephant",
+			"Sloth"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "Which bird is the fastest in the world?",
+		"answers": [
+			"Ostrich",
+			"Peregrine Falcon",
+			"Frigatebird",
+			"Hummingbird"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What kind of animal is a Killer Whale (Orca)?",
+		"answers": [
+			"Whale",
+			"Dolphin",
+			"Shark",
+			"Porpoise"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "Which animal has stripes on its skin as well as its fur?",
+		"answers": [
+			"Zebra",
+			"Tiger",
+			"Leopard",
+			"Hyena"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is the main component of a spider's web silk?",
+		"answers": [
+			"Cellulose",
+			"Chitin",
+			"Protein",
+			"Collagen"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "The giraffe has the same number of neck vertebrae as a human. How many?",
+		"answers": [
+			"Five",
+			"Six",
+			"Seven",
+			"Eight"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "Which bird can fly backward?",
+		"answers": [
+			"Sparrow",
+			"Hummingbird",
+			"Kingfisher",
+			"Albatross"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is a female fox called?",
+		"answers": [
+			"Doe",
+			"Jenny",
+			"Vixen",
+			"Tigress"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "Which animal is known to have fingerprints so similar to humans that they can contaminate crime scenes?",
+		"answers": [
+			"Gorilla",
+			"Chimpanzee",
+			"Koala",
+			"Orangutan"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "What is the largest living bird species by weight and height?",
+		"answers": [
+			"Emu",
+			"Southern Cassowary",
+			"Ostrich",
+			"Condor"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "What does a whale use to feed if it is a baleen whale (like a Blue Whale)?",
+		"answers": [
+			"Teeth",
+			"Gills",
+			"Baleen plates",
+			"Tentacles"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "Which animal does not drink water, getting all its necessary hydration from its food?",
+		"answers": [
+			"Camel",
+			"Kangaroo Rat",
+			"Gila Monster",
+			"Rattlesnake"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is the average number of eyes a bee has?",
+		"answers": [
+			"Two",
+			"Three",
+			"Four",
+			"Five"
+		],
+		"correct_answer": 3
+	},
+	{
+		"question": "Which animal has a tongue that is twice the length of its body?",
+		"answers": [
+			"Anteater",
+			"Frog",
+			"Chameleon",
+			"Giraffe"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "What is the name for the top shell of a tortoise or turtle?",
+		"answers": [
+			"Plastron",
+			"Carapace",
+			"Scute",
+			"Dorsum"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "Which large mammal has a tail so strong it can stand on it and lift its hind legs off the ground?",
+		"answers": [
+			"Kangaroo",
+			"Beaver",
+			"Alligator",
+			"Red Panda"
+		],
+		"correct_answer": 0
+	},
+	{
+		"question": "What is a group of pandas called?",
+		"answers": [
+			"Bamboozle",
+			"Embarrassment",
+			"Clowder",
+			"Shrewdness"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "Which animal is famous for building a 'lodge' out of sticks and mud in a river or pond?",
+		"answers": [
+			"Otter",
+			"Muskrat",
+			"Beaver",
+			"Nutria"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "A group of whales is commonly called a pod, but what is a group of camels called?",
+		"answers": [
+			"Herd",
+			"Caravan",
+			"Pride",
+			"Cete"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is the primary food source of a Blue Whale?",
+		"answers": [
+			"Small Fish",
+			"Squid",
+			"Krill",
+			"Seals"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "What color is a giraffe's tongue?",
+		"answers": [
+			"Red",
+			"Blue/Purple",
+			"Pink",
+			"Green"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "Which animal species is known for spending 80% of its day sleeping?",
+		"answers": [
+			"Sloth",
+			"Lion",
+			"Koala",
+			"Panda"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "What is a group of ferrets called?",
+		"answers": [
+			"Coven",
+			"Mischief",
+			"Business",
+			"Colony"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "Which snake is the world's longest venomous snake?",
+		"answers": [
+			"Black Mamba",
+			"King Cobra",
+			"Inland Taipan",
+			"Diamondback Rattlesnake"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is the main defense mechanism of the Skunk?",
+		"answers": [
+			"Fangs and Venom",
+			"Thick Armor",
+			"Camouflage",
+			"Foul-Smelling Spray"
+		],
+		"correct_answer": 3
+	},
+	{
+		"question": "What is the average lifespan of a common housefly?",
+		"answers": [
+			"1-2 days",
+			"2-4 weeks",
+			"2-4 months",
+			"1 year"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "Which sea creature can change its gender throughout its life?",
+		"answers": [
+			"Dolphin",
+			"Sea Turtle",
+			"Clownfish",
+			"Blue Whale"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "What part of an alligator continues to grow and be replaced throughout its life?",
+		"answers": [
+			"Claws",
+			"Eyes",
+			"Skin",
+			"Teeth"
+		],
+		"correct_answer": 3
+	},
+	{
+		"question": "What is the term for a cat's kneading behavior (pushing its paws in and out)?",
+		"answers": [
+			"Purring",
+			"Making biscuits",
+			"Bunting",
+			"Pouncing"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is the smallest mammal in the world?",
+		"answers": [
+			"Pygmy Shrew",
+			"Etruscan Shrew",
+			"Bumblebee Bat",
+			"Pygmy Marmoset"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "Which animal is the closest living relative to the Tyrannosaurus Rex?",
+		"answers": [
+			"Alligator",
+			"Chicken",
+			"Lizard",
+			"Shark"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is the study of birds called?",
+		"answers": [
+			"Ichthyology",
+			"Herpetology",
+			"Ornithology",
+			"Entomology"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "Which type of animal is a Portuguese Man O' War?",
+		"answers": [
+			"Jellyfish",
+			"Starfish",
+			"Anemone",
+			"Siphonophore (Colony of Polyps)"
+		],
+		"correct_answer": 3
+	},
+	{
+		"question": "How do sea otters keep from drifting apart while they sleep?",
+		"answers": [
+			"They use anchor stones",
+			"They form large rafts",
+			"They hold hands",
+			"They wrap themselves in kelp"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "What is the most venomous spider in the world (by venom potency)?",
+		"answers": [
+			"Black Widow",
+			"Brown Recluse",
+			"Brazilian Wandering Spider",
+			"Sydney Funnel-Web Spider"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "What is the only big cat that cannot roar?",
+		"answers": [
+			"Lion",
+			"Tiger",
+			"Cheetah",
+			"Leopard"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "Which organ does a snake use to 'taste' the air?",
+		"answers": [
+			"Tongue",
+			"Nostrils",
+			"Jacobson's Organ (Vomeronasal)",
+			"Gills"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "What determines the gender of baby sea turtles?",
+		"answers": [
+			"Genetics",
+			"Parent's Age",
+			"Incubation Temperature",
+			"Water Salinity"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "How many humps does a Bactrian camel typically have?",
+		"answers": [
+			"One",
+			"Two",
+			"Three",
+			"Four"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "Which is the most common metal found in a lobster's blue blood?",
+		"answers": [
+			"Iron",
+			"Copper",
+			"Zinc",
+			"Magnesium"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is the name for a male swan?",
+		"answers": [
+			"Drake",
+			"Cob",
+			"Gander",
+			"Stag"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "Which type of animal is the largest rodent in the world?",
+		"answers": [
+			"Beaver",
+			"Capybara",
+			"Porcupine",
+			"Groundhog"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is a group of baboons called?",
+		"answers": [
+			"Tribe",
+			"Company",
+			"Parliament",
+			"Troop"
+		],
+		"correct_answer": 3
+	},
+	{
+		"question": "How much weight can an ant carry relative to its own body weight?",
+		"answers": [
+			"1-5 times",
+			"10-20 times",
+			"10-50 times",
+			"100-200 times"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "The slowest fish in the ocean is often considered to be the:",
+		"answers": [
+			"Sunfish",
+			"Anglerfish",
+			"Seahorse",
+			"Stonefish"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "Which animal can survive without a head for up to a week?",
+		"answers": [
+			"Earthworm",
+			"Cockroach",
+			"Praying Mantis",
+			"Tarantula"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What are the skin cells that allow chameleons to change colors called?",
+		"answers": [
+			"Melanocytes",
+			"Chromatophores",
+			"Rhodopsins",
+			"Keratinocytes"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "Which large cat is known for not being able to roar, only purr?",
+		"answers": [
+			"Tiger",
+			"Lion",
+			"Cheetah",
+			"Jaguar"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "Which bird is known for its ability to fly backward?",
+		"answers": [
+			"Sparrow",
+			"Hummingbird",
+			"Pigeon",
+			"Eagle"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is the gestation period of a cat (approximately)?",
+		"answers": [
+			"30 days",
+			"45 days",
+			"60 days",
+			"90 days"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "What is the substance that gives flamingos their pink color?",
+		"answers": [
+			"Hemoglobin",
+			"Chlorophyll",
+			"Carotenoids",
+			"Melanin"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "The average house dog's sense of smell is how much stronger than a human's?",
+		"answers": [
+			"Twice as strong",
+			"10 times stronger",
+			"100 times stronger",
+			"10,000 to 100,000 times stronger"
+		],
+		"correct_answer": 3
+	},
+	{
+		"question": "What is the longest living vertebrate animal?",
+		"answers": [
+			"Giant Tortoise",
+			"Bowhead Whale",
+			"Greenland Shark",
+			"Ocean Quahog"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "What is a baby hedgehog called?",
+		"answers": [
+			"Kit",
+			"Hoglet",
+			"Pup",
+			"Piglet"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "Which animal has rectangular pupils in its eyes?",
+		"answers": [
+			"Cat",
+			"Goat",
+			"Snake",
+			"Owl"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is the specialized structure that allows fish to take in oxygen from the water?",
+		"answers": [
+			"Lungs",
+			"Spiracles",
+			"Gills",
+			"Blowhole"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "Which animal is the primary consumer of jellyfish?",
+		"answers": [
+			"Shark",
+			"Sea Turtle",
+			"Sea Otter",
+			"Dolphin"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is the most successful social insect group on Earth, based on total biomass?",
+		"answers": [
+			"Wasps",
+			"Bees",
+			"Termites",
+			"Ants"
+		],
+		"correct_answer": 3
+	},
+	{
+		"question": "Which animal is the only marsupial found outside of Australia and New Guinea?",
+		"answers": [
+			"Wombat",
+			"Opossum",
+			"Kangaroo",
+			"Koala"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is a group of giraffes called?",
+		"answers": [
+			"Tower",
+			"Herd",
+			"Journey",
+			"Lounge"
+		],
+		"correct_answer": 0
+	},
+	{
+		"question": "What is the substance that a male penguin often gifts to its female counterpart to win her over?",
+		"answers": [
+			"Fish",
+			"A flower",
+			"A pebble (stone)",
+			"A feather"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "Which of these animals has the thickest fur of any mammal?",
+		"answers": [
+			"Polar Bear",
+			"Sea Otter",
+			"Arctic Fox",
+			"Walrus"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is the name of the period in which an insect undergoes metamorphosis?",
+		"answers": [
+			"Larva",
+			"Egg",
+			"Pupa (Chrysalis)",
+			"Imago"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "The lifespan of an adult dragonfly is generally measured in:",
+		"answers": [
+			"Days",
+			"Weeks or months",
+			"Years",
+			"Decades"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is the purpose of a camel's hump?",
+		"answers": [
+			"To store water",
+			"To store fat",
+			"To regulate body temperature",
+			"To store muscle"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is the term for a frog's baby stage?",
+		"answers": [
+			"Fledgling",
+			"Fry",
+			"Tadpole",
+			"Polliwog"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "Which of these animals is not a reptile?",
+		"answers": [
+			"Crocodile",
+			"Salamander",
+			"Lizard",
+			"Turtle"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is a group of herring called?",
+		"answers": [
+			"School",
+			"Shoal",
+			"Pod",
+			"Colony"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is the smallest bird in the world?",
+		"answers": [
+			"Wren",
+			"Bee Hummingbird",
+			"Finch",
+			"Pygmy Nuthatch"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "Which animal produces mohair?",
+		"answers": [
+			"Alpaca",
+			"Angora Goat",
+			"Llama",
+			"Cashmere Goat"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "Which animal is the only one known to make a laughing sound when tickled?",
+		"answers": [
+			"Dog",
+			"Rat",
+			"Rabbit",
+			"Chimpanzee"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is the biggest fish in the ocean?",
+		"answers": [
+			"Great White Shark",
+			"Whale Shark",
+			"Basking Shark",
+			"Blue Whale"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is the main danger to the Giant Panda's survival?",
+		"answers": [
+			"Predation",
+			"Bamboo Shortage (Habitat Loss)",
+			"Disease",
+			"Overhunting"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "How do snakes smell and taste?",
+		"answers": [
+			"With their nose",
+			"With their tongue and a special organ",
+			"With their skin",
+			"With their gills"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is a group of frogs called?",
+		"answers": [
+			"Congress",
+			"Army",
+			"Knot",
+			"Colony"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "Which animal is known as the 'ship of the desert'?",
+		"answers": [
+			"Elephant",
+			"Camel",
+			"Horse",
+			"Yak"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "How many legs does a crustacean like a lobster or crab typically have?",
+		"answers": [
+			"Six",
+			"Eight",
+			"Ten",
+			"Twelve"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "Which animal is known to hold hands while sleeping to prevent drifting?",
+		"answers": [
+			"Beaver",
+			"Sea Otter",
+			"Penguin",
+			"Dolphin"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is the purpose of the brightly colored markings on a Mandrill's face and rear?",
+		"answers": [
+			"Defense",
+			"Camouflage",
+			"Intimidation and attracting mates",
+			"Display of illness"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "Which is the largest species of venomous snake by size (length and weight)?",
+		"answers": [
+			"King Cobra",
+			"Gaboon Viper",
+			"Eastern Brown Snake",
+			"Black Mamba"
+		],
+		"correct_answer": 0
+	},
+	{
+		"question": "What is a group of owls called?",
+		"answers": [
+			"Hush",
+			"Swoop",
+			"Parliament",
+			"Wise"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "What is the primary substance a silkworm caterpillar produces?",
+		"answers": [
+			"Cotton",
+			"Silk",
+			"Wool",
+			"Nylon"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is a group of porcupines called?",
+		"answers": [
+			"Prickle",
+			"Quill",
+			"Needle",
+			"Cluster"
+		],
+		"correct_answer": 0
+	},
+	{
+		"question": "Which marine mammal has the longest lifespan?",
+		"answers": [
+			"Killer Whale",
+			"Humpback Whale",
+			"Blue Whale",
+			"Bowhead Whale"
+		],
+		"correct_answer": 3
+	},
+	{
+		"question": "What kind of animal is a tuatara, native to New Zealand?",
+		"answers": [
+			"Lizard",
+			"Snake",
+			"Bird",
+			"Reptile"
+		],
+		"correct_answer": 3
+	},
+	{
+		"question": "Which animal's defense mechanism includes shooting blood from its eyes?",
+		"answers": [
+			"Glass Frog",
+			"Horned Lizard",
+			"Axolotl",
+			"Komodo Dragon"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "Which dog breed is known for having a blue-black tongue?",
+		"answers": [
+			"Siberian Husky",
+			"Chow Chow",
+			"Golden Retriever",
+			"Beagle"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is the average number of teeth a Great White Shark has at any given time?",
+		"answers": [
+			"50",
+			"100",
+			"300",
+			"Over 3,000"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "Which animal is the primary carrier of rabies in the United States?",
+		"answers": [
+			"Dog",
+			"Raccoon",
+			"Bat",
+			"Skunk"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "What is a young rabbit called?",
+		"answers": [
+			"Kit",
+			"Bunny",
+			"Leveret",
+			"Pup"
+		],
+		"correct_answer": 0
+	},
+	{
+		"question": "What is the material that makes up a shark's skeleton?",
+		"answers": [
+			"Bone",
+			"Keratin",
+			"Cartilage",
+			"Calcium"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "Which farm animal is the only one known to be able to get sunburn?",
+		"answers": [
+			"Cow",
+			"Sheep",
+			"Pig",
+			"Chicken"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "What is the largest lizard in the world?",
+		"answers": [
+			"Iguana",
+			"Monitor Lizard",
+			"Komodo Dragon",
+			"Gila Monster"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "Which animal is known to plant thousands of trees across the world by burying nuts and seeds?",
+		"answers": [
+			"Monkey",
+			"Squirrel",
+			"Beaver",
+			"Deer"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is the term for a frog or toad's ability to absorb water through its skin?",
+		"answers": [
+			"Osmosis",
+			"Respiration",
+			"Cutaneous Respiration",
+			"Cloacal Absorption"
+		],
+		"correct_answer": 0
+	},
+	{
+		"question": "What is the scientific name for the domestic dog?",
+		"answers": [
+			"Felis catus",
+			"Canis lupus familiaris",
+			"Panthera leo",
+			"Equus caballus"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is a group of badgers called?",
+		"answers": [
+			"Clan",
+			"Set",
+			"Cete",
+			"Company"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "Which is the most common metal found in a lobster's blue blood?",
+		"answers": [
+			"Iron",
+			"Copper",
+			"Zinc",
+			"Magnesium"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "The world's smallest known reptile is the:",
+		"answers": [
+			"Pygmy Chameleon",
+			"Brookesia nana (Chameleon)",
+			"Dwarf Gecko",
+			"Leopard Gecko"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "How many wings does a mosquito have?",
+		"answers": [
+			"Two",
+			"Four",
+			"Six",
+			"Eight"
+		],
+		"correct_answer": 0
+	},
+	{
+		"question": "What is the largest living primate?",
+		"answers": [
+			"Orangutan",
+			"Chimpanzee",
+			"Gorilla",
+			"Baboon"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "Which animal is the only one in the world that can rotate its head almost 360 degrees?",
+		"answers": [
+			"Eagle",
+			"Falcon",
+			"Owl",
+			"Parrot"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "What is the color of the most poisonous frog in the world (Golden Poison Frog)?",
+		"answers": [
+			"Red",
+			"Blue",
+			"Green",
+			"Yellow/Orange"
+		],
+		"correct_answer": 3
+	},
+	{
+		"question": "Which animal is known for its ability to go without sleep for the longest period?",
+		"answers": [
+			"Dolphin",
+			"Bullfrog",
+			"Shark",
+			"Elephant"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is the material that makes up a shark's skeleton?",
+		"answers": [
+			"Bone",
+			"Keratin",
+			"Cartilage",
+			"Calcium"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "What is the longest insect in the world by body length?",
+		"answers": [
+			"Atlas Moth",
+			"Giant Weta",
+			"Phryganistria chinensis (Stick Insect)",
+			"Goliath Beetle"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "The scientific study of fish is called:",
+		"answers": [
+			"Herpetology",
+			"Mammalogy",
+			"Ichthyology",
+			"Entomology"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "Which animal has a brain that can grow larger after being damaged?",
+		"answers": [
+			"Dolphin",
+			"Axolotl",
+			"Zebra",
+			"Octopus"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "Which animal has the strongest bite force of any animal on Earth (measured in PSI)?",
+		"answers": [
+			"Grizzly Bear",
+			"Hippopotamus",
+			"Saltwater Crocodile",
+			"Jaguar"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "Which animal uses echolocation to navigate and hunt?",
+		"answers": [
+			"Owl",
+			"Bat",
+			"Fox",
+			"Rabbit"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is the collective noun for a group of snakes?",
+		"answers": [
+			"Bundle",
+			"Pit",
+			"Quiver",
+			"Knot"
+		],
+		"correct_answer": 3
+	},
+	{
+		"question": "Which mammal has the longest gestation period?",
+		"answers": [
+			"Human",
+			"Giraffe",
+			"Elephant",
+			"Blue Whale"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "What is the name of the white, fleshy covering on the seeds of the Yew tree that is eaten by birds?",
+		"answers": [
+			"Drupe",
+			"Aril",
+			"Acorn",
+			"Berry"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "Which animal is the most venomous mammal in the world?",
+		"answers": [
+			"Shrew",
+			"Platypus",
+			"Slow Loris",
+			"Mole"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is the lifespan of an adult mayfly?",
+		"answers": [
+			"A few minutes to a few days",
+			"A month",
+			"A year",
+			"Several years"
+		],
+		"correct_answer": 0
+	},
+	{
+		"question": "Which animal has the largest eyes of any animal on Earth?",
+		"answers": [
+			"Blue Whale",
+			"Giant Squid",
+			"Elephant",
+			"Ostrich"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What color is the 'blood' of insects like grasshoppers?",
+		"answers": [
+			"Red",
+			"Blue",
+			"Green/Yellow (Hemolymph)",
+			"Clear"
+		],
+		"correct_answer": 2
+	},
+	{
+		"question": "What is the fastest swimming animal in the ocean?",
+		"answers": [
+			"Dolphin",
+			"Marlin/Sailfish",
+			"Tuna",
+			"Orca"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "Which bird is known for its ability to mimic human speech and other sounds?",
+		"answers": [
+			"Raven",
+			"Parrot",
+			"Magpie",
+			"Lyrebird"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is the smallest species of monkey in the world?",
+		"answers": [
+			"Tamarin",
+			"Pygmy Marmoset",
+			"Spider Monkey",
+			"Capuchin Monkey"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is a female donkey called?",
+		"answers": [
+			"Mare",
+			"Jenny",
+			"Ewe",
+			"Sow"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "Which insect can survive a week after decapitation?",
+		"answers": [
+			"Ant",
+			"Cockroach",
+			"Wasp",
+			"Beetle"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is the primary food of the Arctic Fox in the winter?",
+		"answers": [
+			"Fish",
+			"Lemmings and Voles",
+			"Arctic Hare",
+			"Seal Pups"
+		],
+		"correct_answer": 1
+	},
+	{
+		"question": "What is a group of leopards called?",
+		"answers": [
+			"Lounge",
+			"Pride",
+			"Leap",
+			"Pounce"
+		],
+		"correct_answer": 0
+	},
+	{
+		"question": "Which animal is the primary consumer of jellyfish?",
+		"answers": [
+			"Shark",
+			"Sea Turtle",
+			"Sea Otter",
+			"Dolphin"
+		],
+		"correct_answer": 1
+	}
+]
